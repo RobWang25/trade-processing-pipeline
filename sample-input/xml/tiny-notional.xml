@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trade>
+    <tradeId>TRD-TINYXML-001</tradeId>
+    <book>FIXED-INCOME</book>
+    <counterparty>GLOBEX</counterparty>
+    <tradeDate>2026-04-29</tradeDate>
+    <product type="cashflow">
+        <legId>leg-1</legId>
+        <notional>500.0</notional>
+        <currency>USD</currency>
+        <rate>0.03</rate>
+        <paymentMonths>6</paymentMonths>
+    </product>
+</trade>

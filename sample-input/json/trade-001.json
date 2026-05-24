@@ -1,0 +1,33 @@
+{
+  "tradeId": "TRD-JSON-001",
+  "book": "EQUITY-DERIV",
+  "counterparty": "ACME-CORP",
+  "tradeDate": "2026-04-30",
+  "product": {
+    "type": "composite",
+    "legId": "root",
+    "currency": "USD",
+    "children": [
+      {
+        "type": "option",
+        "legId": "leg-1",
+        "notional": 5000000.0,
+        "currency": "USD",
+        "kind": "CALL",
+        "underlying": "AAPL",
+        "strike": 200.0,
+        "spot": 220.0,
+        "volatility": 0.25,
+        "timeToExpiryYears": 0.5
+      },
+      {
+        "type": "cashflow",
+        "legId": "leg-2",
+        "notional": 2000000.0,
+        "currency": "USD",
+        "rate": 0.045,
+        "paymentMonths": 12
+      }
+    ]
+  }
+}

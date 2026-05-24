@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trade>
+    <tradeId>TRD-BADXML-001</tradeId>
+    <book>EQUITY-DERIV</book>
+    THIS IS NOT VALID XML
+    <counterparty>ACME-CORP</counterparty>
+</trade>

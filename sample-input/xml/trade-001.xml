@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<trade>
+    <tradeId>TRD-XML-001</tradeId>
+    <book>EQUITY-DERIV</book>
+    <counterparty>GLOBEX</counterparty>
+    <tradeDate>2026-04-29</tradeDate>
+    <product type="option">
+        <legId>leg-1</legId>
+        <notional>1500000.0</notional>
+        <currency>USD</currency>
+        <kind>PUT</kind>
+        <underlying>MSFT</underlying>
+        <strike>400.0</strike>
+        <spot>380.0</spot>
+        <volatility>0.22</volatility>
+        <timeToExpiryYears>0.25</timeToExpiryYears>
+    </product>
+</trade>

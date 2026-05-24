@@ -1,0 +1,14 @@
+{
+  "tradeId": "TRD-FUTUREDATE-001",
+  "book": "EQUITY-DERIV",
+  "counterparty": "ACME-CORP",
+  "tradeDate": "2099-12-31",
+  "product": {
+    "type": "cashflow",
+    "legId": "leg-1",
+    "notional": 500000.0,
+    "currency": "USD",
+    "rate": 0.03,
+    "paymentMonths": 6
+  }
+}
